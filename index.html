@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aether Client | Next Gen Minecraft</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo"><i class="fa-solid fa-cloud"></i> AETHER</div>
+        <div class="links">
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#" class="discord-btn" onclick="alert('Community Discord is coming soon!')"><i class="fa-brands fa-discord"></i> Discord (Soon)</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge">V1.0 NOW AVAILABLE</div>
+            <h1>Minecraft,<br> <span class="gradient-text">Unleashed.</span></h1>
+            <p>The high-performance launcher built for speed. Manage instances, install mods instantly, and customize your experience with a sleek, modern dashboard.</p>
+            
+            <div class="cta-group">
+                <button class="btn-primary" onclick="download()"><i class="fa-brands fa-windows"></i> Download for Windows</button>
+                <a href="https://github.com/Jeckomakesstuff/aether/tree/main" target="_blank">
+                    <button class="btn-secondary"><i class="fa-brands fa-github"></i> View Source</button>
+                </a>
+            </div>
+
+            <div class="stats">
+                <div class="stat"><b>1.21.11</b> <span>Latest Supported</span></div>
+                <div class="stat"><b>Fabric</b> <span>Loader Native</span></div>
+                <div class="stat"><b>FREE</b> <span>Open Source</span></div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="floating-card">
+                <div class="mockup-header">
+                    <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                </div>
+                <img src="preview.png" style="width:100%; border-radius:0 0 16px 16px; display:block;">
+            </div>
+        </div>
+    </header>
+
+    <section id="features">
+        <h2>Everything You Need.</h2>
+        <p style="text-align:center; color:#888; margin-bottom:50px;">Aether replaces your mods folder with a powerful UI.</p>
+        
+        <div class="grid">
+            <div class="card">
+                <i class="fa-solid fa-bolt icon"></i>
+                <h3>Velocity Engine</h3>
+                <p>Optimized for performance. Includes Sodium, Lithium, and performance tweaks out of the box.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-folder-tree icon"></i>
+                <h3>Instance Manager</h3>
+                <p>Keep your 1.8.9 PvP mods separate from your 1.21 Survival world. Switch profiles in one click.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-download icon"></i>
+                <h3>Mod Center</h3>
+                <p>Search and install mods from Modrinth directly inside the launcher. No more dragging files.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-users icon"></i>
+                <h3>Account Switcher</h3>
+                <p>Manage multiple Microsoft accounts and hot-swap them instantly without restarting.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-puzzle-piece icon"></i>
+                <h3>Addons Menu</h3>
+                <p>Toggle features like Zoom, Fullbright, and Physics with a single switch. No configuration needed.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-palette icon"></i>
+                <h3>Theme Engine</h3>
+                <p>Make it yours. Customize the launcher's accent color to match your setup.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aether Client. Not affiliated with Mojang Studios.</p>
+    </footer>
+
+   <script>
+        function download() {
+            // Direct download link from your GitHub Release
+            window.location.href = "https://github.com/Jeckomakesstuff/aether/releases/download/v1.0.0-alpha/aether-client.Setup.1.0.0.exe";
+        }
+    </script>
+</body>
+</html>
